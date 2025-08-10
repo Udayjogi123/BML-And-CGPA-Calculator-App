@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/img"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Radio buttons to switch -->
+        <RadioGroup
+            android:id="@+id/modeSelector"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/radioBml"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="BML Calculator"
+                android:textColor="@color/white"/>
+
+            <RadioButton
+                android:id="@+id/radioCgpa"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CGPA Calculator"
+                android:textColor="@color/white"/>
+        </RadioGroup>
+
+        <!-- BML Section -->
+        <LinearLayout
+            android:id="@+id/bmlSection"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+
+            <EditText
+                android:id="@+id/heightInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Height (in meters)"
+                android:textColorHint="@color/white"
+                android:inputType="numberDecimal"
+                android:layout_marginBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/weightInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Weight (in kg)"
+                android:textColorHint="@color/white"
+                android:inputType="numberDecimal"
+                android:layout_marginBottom="12dp"/>
+
+            <Button
+                android:id="@+id/btnCalculateBml"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calculate BML" />
+
+            <TextView
+                android:id="@+id/bmlResult"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:layout_marginTop="12dp"/>
+        </LinearLayout>
+
+        <!-- CGPA Section -->
+        <LinearLayout
+            android:id="@+id/cgpaSection"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:layout_marginTop="16dp">
+
+            <EditText
+                android:id="@+id/subject1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Subject 1 Grade"
+                android:inputType="numberDecimal"/>
+            <EditText android:id="@+id/subject2" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Subject 2 Grade" android:textColorHint="@color/white" android:inputType="numberDecimal"/>
+            <EditText android:id="@+id/subject3" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Subject 3 Grade" android:textColorHint="@color/white" android:inputType="numberDecimal"/>
+            <EditText android:id="@+id/subject4" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Subject 4 Grade" android:textColorHint="@color/white" android:inputType="numberDecimal"/>
+            <EditText android:id="@+id/subject5" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Subject 5 Grade" android:textColorHint="@color/white" android:inputType="numberDecimal"/>
+
+            <Button
+                android:id="@+id/btnCalculateCgpa"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calculate CGPA"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                android:id="@+id/cgpaResult"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:layout_marginTop="12dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
